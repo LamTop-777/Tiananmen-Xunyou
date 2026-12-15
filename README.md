@@ -1,164 +1,171 @@
 <div align="center">
 
-# 巡游 · 天安门广场
+**English**　·　[简体中文](README.zh-CN.md)
 
-**XUNYOU　/　TIANANMEN SQUARE, BEIJING**  
-Blender 建筑场景与材质研究　·　Cycles　·　R5
+# Xunyou · Tiananmen Square
 
-[**下载可编辑工程**](https://github.com/LamTop-777/Tiananmen-Xunyou/releases/tag/r5)　/　[制作手记](ITERATIONS.md)　/　[图版索引](gallery/)　/　[脚本导读](scripts/)　/　[素材出处](SOURCES.md)
+**巡游　｜　Beijing, China**  
+An architectural study in Blender Cycles · R5
+
+[**Download the Blender scene**](https://github.com/LamTop-777/Tiananmen-Xunyou/releases/tag/r5)　/　[Gallery](gallery/)　/　[Making of](ITERATIONS.md)　/　[Scripts](scripts/)　/　[Credits](SOURCES.md)
 
 </div>
 
-![长安街近车道的汽车驶过棉桃灯与天安门城楼，R5 第 12 帧](gallery/avenue.jpg)
+![Afternoon traffic passing Tiananmen Gate on Chang’an Avenue](gallery/avenue.jpg)
 
-*长安街，下午。R5 · 第 12 帧 · 45 mm。前景的车轮已经模糊，隔着车道还能看清檐下的灯笼。*
+*Chang’an Avenue · R5 · 45 mm. The nearest cars blur past. Across the avenue, the red lanterns are still distinct in the shade of the eaves.*
 
-从长安街的路缘出发，越过金水桥，穿过城门，再从城楼向南看。十段机位共用一个三维场景。沿途既能看到广场上人和车的尺度，也能走近看一块栏板、一段梁枋、圈椅扶手上的一道木纹。
+From across the square, Tiananmen reads as two long strokes of gold above a red wall. Walk closer and the lower stroke breaks into hundreds of round tile ends. Look underneath and the roof seems to rest on a row of small, painted hands.
 
-**当前发布的是 R5 场景。** 时间轴按 4K、24 帧/秒、60 秒设计；正式序列已完成 43 / 1,440 帧，渲染暂停。下方的特写选自不同建模阶段，图注和[图版索引](gallery/README.md)标明来源。
+**Xunyou** (巡游, “a journey through”) follows Beijing’s Central Axis from the street to the Jinshui Bridges, through the vaulted gateway and up to the terrace. Ten cameras share one 3D scene. The close-ups below come from several stages of the model; the [gallery index](gallery/README.md) identifies each one.
 
-## 01　站在中轴线上
+## 01 · Looking along the axis
 
-![广场北端正面实拍，Daniel Case，2014](gallery/ref-axis.jpg)
+![Daniel Case’s frontal photograph of Tiananmen Gate from the north end of the square](gallery/ref-axis.jpg)
 
-*实拍 · 2014 年 4 月 · [Daniel Case / CC BY-SA 3.0](SOURCES.md)*
+*Photograph · April 2014 · [Daniel Case / CC BY-SA 3.0](SOURCES.md)*
 
-![Shicheng 阶段的正面全景，五个券洞与双层檐口](gallery/axis.jpg)
+![Front elevation of the model with five archways and two tiers of eaves](gallery/axis.jpg)
 
-*模型 · Shicheng · 正立面裁幅*
+*Blender · Shicheng · cropped elevation*
 
-先沿正中券洞向上看，再向两边数门洞。中轴上方的两道檐口、两侧华表与城台边缘，决定了这座建筑在远处的轮廓。对照也能看出差别：模型中的檐下更暗，灯笼和旗帜的布置不同，路面交通按场景另行编排。
+Start at the central arch. Follow it up through the upper storey to the roof ridge, then look out towards the two carved columns, the *huabiao* (华表). The columns frame the gate against the sky. Five openings divide the long wall into a rhythm you can read even across several lanes of traffic.
 
-| 实拍参考 | Blender 渲染 |
+| Reference photograph | Blender study |
 | :---: | :---: |
-| ![实拍：华表和城楼的斜向关系](gallery/ref-angle.jpg) | ![Shicheng：从长安街斜望城楼](gallery/angle.jpg) |
-| [Windmemories · 2019 · CC BY-SA 4.0](SOURCES.md) | Shicheng · 斜看上下檐的出挑 |
-| ![实拍：正中券洞、墙面与城楼](gallery/ref-gate.jpg) | ![Yulu：金水桥望向城台及券洞](gallery/gate.jpg) |
-| [Siyuwj · 2014 · CC BY-SA 4.0](SOURCES.md) | Yulu · 桥头仰看城台与门洞 |
+| ![A stone huabiao and the two projecting roofs seen at an angle](gallery/ref-angle.jpg) | ![An oblique view of the model from Chang’an Avenue](gallery/angle.jpg) |
+| [Windmemories · 2019 · CC BY-SA 4.0](SOURCES.md) | Shicheng · projection of the two roofs |
+| ![A close view of the central gateway and the red wall](gallery/ref-gate.jpg) | ![The gateway seen over the carved bridge railings](gallery/gate.jpg) |
+| [Siyuwj · 2014 · CC BY-SA 4.0](SOURCES.md) | Yulu · looking up from the bridge |
 
-这些照片拍自不同地点和时段，适合比对形制和遮挡关系。第三张也是早期纹理的参考底图，具体裁切、改编及授权见[图像出处](SOURCES.md)。
+The photographs vary in date, position and light. Compare the sweep of the eaves and the depth of the arches; the lanterns, flags and traffic vary between views. The third photograph also informed early texture work. [Image sources and adaptations](SOURCES.md)
 
-## 02　从脊兽到檐下彩画
+## 02 · The weight of a roof, the lightness of a line
 
-![仰看重檐翼角：瓦垄、层叠斗拱、梁枋与灯笼](gallery/wing.jpg)
+![Looking up at the rising corner of the double roof, with glazed tiles, painted brackets and a lantern](gallery/wing.jpg)
 
-*Wangzhu · 翼角仰视。顺着下檐的瓦当看向左上角，能看到转角处连续的瓦垄和下方承托它的木构。*
+*Wangzhu · At the corner, the rows of glazed tiles turn upwards. Follow the lower edge back down to the timberwork.*
 
-| ![屋脊上的仙人和走兽，前景为圆瓦当](gallery/ridge.jpg) | ![檐下斗拱的青绿底色与金线纹饰](gallery/brackets.jpg) |
+| ![A rider and ceramic guardians in single file above the circular tile ends](gallery/ridge.jpg) | ![Interlocking blue-green brackets with fine gold ornament](gallery/brackets.jpg) |
 | :--- | :--- |
-| **琉璃瓦与走兽 · Courts**　八列脊饰各自安排一位骑者和九只形态不同的走兽。瓦脚的矿物沉积与釉面迎光处分别处理。 | **斗拱 · Wangzhu**　转角补上原来仰视时露空的承托件。深色木构上的金线跟着构件表面转折。 |
+| **Ridge figures · 仙人走兽**　On each of eight ridges in the model, a rider leads nine individually shaped guardians. Against the sky, the gaps between them matter as much as their silhouettes. | **Bracket sets · 斗拱**　In a *dougong* assembly, timber blocks and projecting arms interlock in tiers to support the eaves. Here the blue-green faces catch the skylight while the recesses stay dark. |
 
-![沿城楼梁枋望向檐下的红灯笼与彩画](gallery/lintel.jpg)
+![Painted beams and lanterns beneath the eaves of the gate tower](gallery/lintel.jpg)
 
-*Dengxia · 檐下。下面两条是工程用于梁枋的彩画和相应金饰遮罩，可以对着读。*
+*Dengxia · Painted beams seen from below. The next two strips show the colour design and the corresponding gilding mask.*
 
-![青绿底和玺风格彩画，游龙、火焰与宝珠](gallery/painting.jpg)
-![对应的线性金饰遮罩，白色部分表示选中的纹样](gallery/gilding.jpg)
+![Paired dragons, a pearl, flames and clouds on a blue-green beam design](gallery/painting.jpg)
+![The white lines pick out the areas of gilding on that same beam](gallery/gilding.jpg)
 
-**和玺彩画研究。** 先在青绿分区里画出对龙、宝珠、火焰和卷云，再输出一份单独的黑白遮罩。这样能分别控制金线和底色的反光。纹样按构图重新绘制，并非原作拓本。查看[纹样绘制](scripts/hecai_design.py)和[梁枋材质](scripts/hecai.py)。
+**Gold in the shade · 和玺彩画**  
+In Qing imperial *hexi* painting, artisans built up selected outlines with a paste and laid gold leaf over them. Even a fine line could catch light at an angle. In the first strip, look for the pearl between two dragons. In the second, the colour falls away and you can follow the path of the gold through the clouds and flames.
 
-## 03　金水桥的石头
+The model uses a redrawn design and a separate mask so the gilding catches light differently from the blue and green ground. [Pattern drawing](scripts/hecai_design.py) · [Beam material](scripts/hecai.py)
 
-![从水面附近看金水桥券与红墙倒影](gallery/bridge.jpg)
+## 03 · Carving the Jinshui Bridges
 
-*Yulu · 桥下。贴近水面时，桥洞的投影、栏杆的透空和水底的暗部落在同一幅画面里。*
+![Light beneath the Jinshui Bridges and the reflection of the red wall](gallery/bridge.jpg)
 
-| ![金水桥边的石狮、须弥座及栏杆](gallery/lion.jpg) | ![望柱上雕出的龙首近景](gallery/dragon.jpg) |
+*Yulu · Near the water, the dark arch, the openings in the stone railing and the reflected wall share one view.*
+
+| ![Guardian lion and carved pedestal beside a bridge](gallery/lion.jpg) | ![Carved dragon head on a balustrade post](gallery/dragon.jpg) |
 | :--- | :--- |
-| **石狮 · Wangzhu**　狮鬃、前爪、台座分层塑形，石纹从亮面延伸进凹槽。 | **龙首 · Yulu**　把独立的眼、鼻与口线收进石体，观察眉骨下方和嘴角投下的窄影。 |
+| **Stone lion · Wangzhu**　The mane, paws and pedestal are built in layers. A continuous stone grain runs from the high points into the cuts. | **Dragon head · Yulu**　The eyes, nostrils and mouth are cut into the stone. Narrow shadows under the brow and along the jaw give the head its expression. |
 
-| 修改前 · Wangzhu | 修改后 · Yulu |
+| Earlier panel · Wangzhu | Revised panel · Yulu |
 | :---: | :---: |
-| ![早期石栏板：分开的花头与涡卷](gallery/frieze-before.jpg) | ![后期石栏板：连成一片的枝叶花卉浮雕](gallery/frieze.jpg) |
+| ![Earlier panel with separate flower heads and curls](gallery/frieze-before.jpg) | ![Revised panel with flowers and trailing leaves carved as continuous relief](gallery/frieze.jpg) |
 
-同一块栏板，早期的花头和卷曲线条彼此分离，边缘像贴上去的饰物。后一次把枝叶连成完整的浅浮雕，上下两端回收到石面里，再让光线勾出花瓣的层次。[望柱建模](scripts/wangzhu.py) · [栏板与龙首](scripts/yulu.py)
+Follow one stem from blossom to blossom. In the earlier panel, the flowers sit apart. In the revision, the leaves emerge from the slab and taper back into it. A shallow cut is enough to cast a thread of shadow across the stone. [Balustrade posts](scripts/wangzhu.py) · [Relief and dragon head](scripts/yulu.py)
 
-## 04　灯笼、木作和织锦
+## 04 · Red silk, lacquer and brocade
 
-![城楼南廊，格扇与灯笼在斜射日光中逐渐远去](gallery/gallery.jpg)
+![A row of lanterns and lattice doors in the south gallery](gallery/gallery.jpg)
 
-*Dengxia · 南廊。光从柱间进来，掠过红漆、格扇和地面的石缝。*
+*Dengxia · Sunlight comes between the columns of the south gallery, crossing lacquered timber, lattice doors and joints in the paving.*
 
-| ![灯笼下缘的布面分片、金色肋条与金属灯座](gallery/lantern.jpg) | ![灯笼下分束垂落的丝穗](gallery/fringe.jpg) |
+| ![Fabric panels, ribs and the turned metal base of a lantern](gallery/lantern.jpg) | ![Individual red fibres separating at the end of a tassel](gallery/fringe.jpg) |
 | :--- | :--- |
-| **灯衣**　以 48 道骨架、12 片布幅拟合灯体。红布靠环境光显色，底座单独做出卷边和收口。 | **流苏**　每束绳以一根芯线和六根绕线构成，根部仍跟随原来的绑扎点，细丝到末端才散开。 |
+| **Lantern body · 灯衣**　The model stretches twelve fabric panels over 48 ribs. Daylight brings out the red cloth and picks out the rolled metal rim below. | **Tassels · 流苏**　Six fine strands twist around each core. They stay together at the knot, then loosen into individual fibres near the tips. |
 
-![会客厅全景：宫灯、屏风、成列座椅和地毯](gallery/reception.jpg)
+![Reception room with hanging lamps, a landscape screen, paired chairs and a patterned carpet](gallery/reception.jpg)
 
-*Jinxiu · 会客厅。室内依据公开照片推演，陈设、挂画与地毯经过重新设计，房间位置和尺寸为估计值。*
+*Jinxiu · The reception room takes its proportions from public photographs. The landscape, carpet and arrangement of the furniture were developed for this scene.*
 
-| ![圈椅的织锦、滚边与沿扶手弯曲的木纹](gallery/brocade.jpg) | ![成对的木椅、茶几、杯盖与屏风山水](gallery/table.jpg) |
+| ![Woven floral roundels, upholstery piping and wood grain in a curved armrest](gallery/brocade.jpg) | ![Lidded tea bowls, side tables and paired seats against a landscape screen](gallery/table.jpg) |
 | :--- | :--- |
-| **Suiluo · 扶手与软包**　木材的导管和细亮纹按每一块料的纹理方向铺开。坐垫受压处的滚边与两股缝线一起下沉。 | **Jinxiu · 陈设**　用杯盖、盏足和小几的窄高光衬出深色木作；把视线从织锦团花带回后方山水。 |
+| **Brocade · Suiluo**　The floral medallions repeat across the cushion. At its edge, the piping and two lines of stitching dip together. Grain follows the curve of the wooden arm. | **A place for tea · Jinxiu**　The narrow highlight around a porcelain lid sits between two dark wooden arms. The paired chairs leave a small opening through to the landscape behind them. |
 
-[木纹与缝线](scripts/jinxiu.py) · [簇绳与穗尾](scripts/suiluo.py) · [灯衣与灯座](scripts/dengxia.py)
+The paired seats echo the larger symmetry outside. Indoors, the distance between them is measured by a tea table. [Wood and stitching](scripts/jinxiu.py) · [Twisted cords](scripts/suiluo.py) · [Lantern construction](scripts/dengxia.py)
 
-## 05　从城楼回望广场
+## 05 · Looking south across the square
 
-![城楼南望，车流、旗杆、广场与远处天际线](gallery/terrace.jpg)
+![Southward view from the terrace across traffic, the flagpole and Tiananmen Square](gallery/terrace.jpg)
 
-*Shicheng · 城楼南望。近处的车道横贯画面，再往远处，两边的建筑围出南北轴线。*
+*Shicheng · From the terrace, traffic crosses the composition from side to side. Beyond it, the eye travels south between the long façades.*
 
-| ![人民大会堂与花坛](gallery/hall.jpg) | ![中国国家博物馆柱廊与台阶](gallery/museum.jpg) |
+| ![Great Hall of the People behind a flower bed](gallery/hall.jpg) | ![Steps and colonnade of the National Museum of China](gallery/museum.jpg) |
 | :--- | :--- |
-| 人民大会堂 · 西侧长立面 | 中国国家博物馆 · 西入口柱廊 |
-| ![毛主席纪念堂入口和广场行人](gallery/memorial.jpg) | ![纪念碑前低矮的花带与草坪](gallery/garden.jpg) |
-| 毛主席纪念堂 · 入口踏步与重檐 | 纪念碑周边 · 花带与草坪 |
+| Great Hall of the People · west side of the square | National Museum of China · west entrance |
+| ![Chairman Mao Memorial Hall and visitors on the plaza](gallery/memorial.jpg) | ![Bands of flowers and grass near the monument](gallery/garden.jpg) |
+| Chairman Mao Memorial Hall · steps and double roof | Monument grounds · planting and lawn |
 
-上面的三座建筑取自 Shicheng，草坪取自 Wangzhu。后续巡游版进一步加深国博入口、补齐大会堂两翼柱列、重做纪念堂四面回廊，并更新华灯和绿地。可在下方 R5 抽检图中看最新的纪念堂与广场视角。
+The three exterior studies are from Shicheng, the garden from Wangzhu. Later revisions deepened the museum entrance, extended the Great Hall’s colonnades and rebuilt the galleries on all four sides of the Memorial Hall. The R5 views below show the square from the revised cameras.
 
 <details>
-<summary><b>再靠近一些：铺地、花瓣、纪念碑石饰与旗面</b></summary>
+<summary><b>Four details at street level: paving, petals, carved stone and cloth</b></summary>
 
-| ![长安街路面上的拼缝与车道标线](gallery/paving.jpg) | ![花坛里的橙色花冠、花心和叶片](gallery/petals.jpg) |
+| ![Granite joints and lane markings on Chang’an Avenue](gallery/paving.jpg) | ![Orange flowers and leaves viewed from above](gallery/petals.jpg) |
 | :--- | :--- |
-| Wangzhu · 花岗岩铺地与接缝 | ChangAn-Light · 花冠与叶片 |
-| ![纪念碑石刻花环和绶带](gallery/chrysanthemum.jpg) | ![檐角前起伏的红旗与缝边](gallery/silk.jpg) |
-| Beijing-Afternoon · 石刻花环和绶带 | Wangzhu · 旗面与缝边同步起伏 |
+| Wangzhu · granite paving | ChangAn-Light · flower heads and foliage |
+| ![Stone garlands and folded ribbons on the monument](gallery/chrysanthemum.jpg) | ![Red flags and their hems in front of the eaves](gallery/silk.jpg) |
+| Beijing-Afternoon · carved garlands and ribbons | Wangzhu · fabric and stitched hems moving together |
 
 </details>
 
-## 06　打开工程，走一遍十个镜头
+## 06 · Explore the scene in Blender
 
-![R5 测试图：金水桥推进、纪念堂、广场升起与回到中轴](gallery/r5.jpg)
+![Six R5 views of the bridge, the gateway, the Memorial Hall and the central axis](gallery/r5.jpg)
 
-*R5 · 六张低分辨率机位测试，按行阅读。点击图像可查看大图。*
+*R5 · Six camera views, read from left to right.*
 
-1. 在 [R5 发布页](https://github.com/LamTop-777/Tiananmen-Xunyou/releases/tag/r5) 的 **Assets** 下载 **`Xunyou.blend`**（902,884,322 字节）。自动生成的 Source code 压缩包仅包含仓库文件。
-2. 用 **Blender 5.2.2 LTS** 打开工程，按小键盘 `0` 进入相机视图。没有小键盘时选择 **视图 → 相机 → 活动相机**。先用实体模式浏览，跳到下表起始帧即可切换镜头。
-3. 在文本编辑器查看 `Material sources` 与 `Music | Axis`，音轨已打包在视频序列编辑器的第 1 通道。工程包含约 5.34 万个对象、137 台相机和 91 张打包图像，其中 10 台相机用于本次运镜。
+1. Download **[Xunyou.blend](https://github.com/LamTop-777/Tiananmen-Xunyou/releases/download/r5/Xunyou.blend)** (861 MiB) under **Assets** on the [R5 release page](https://github.com/LamTop-777/Tiananmen-Xunyou/releases/tag/r5). The source archives contain the repository files only.
+2. Open it in **Blender 5.2.2 LTS**. Start in Solid view and press `Numpad 0` or choose **View → Cameras → Active Camera**. Jump to any starting frame below to visit that viewpoint.
+3. The scene contains 53,400 objects, 91 packed images and 137 cameras. Ten cameras are bound to timeline markers. The score, *Axis*, is packed on channel 1. Open `Material sources` and `Music | Axis` in Blender’s Text Editor for credits.
 
-| 帧段 | 视角 | 焦距 | 帧段 | 视角 | 焦距 |
+| Frames | View | Lens | Frames | View | Lens |
 | ---: | --- | ---: | ---: | --- | ---: |
-| 1–144 | 长安街横移 | 45 mm | 721–840 | 掠过花坛 | 48 mm |
-| 145–240 | 仰望棉桃灯 | 62 mm | 841–984 | 国博柱廊 | 34 mm |
-| 241–408 | 金水桥推进 | 23 mm | 985–1128 | 纪念堂斜向推进 | 27 mm |
-| 409–576 | 穿过城门 | 22 mm | 1129–1296 | 城楼南望升高 | 29 mm |
-| 577–720 | 人民大会堂 | 34 mm | 1297–1440 | 回到中轴 | 42 mm |
+| 1–144 | Chang’an Avenue | 45 mm | 721–840 | Flower beds | 48 mm |
+| 145–240 | Cotton-bud lamps | 62 mm | 841–984 | Museum colonnade | 34 mm |
+| 241–408 | Jinshui Bridge | 23 mm | 985–1128 | Memorial Hall | 27 mm |
+| 409–576 | Inside the gateway | 22 mm | 1129–1296 | Above the terrace | 29 mm |
+| 577–720 | Great Hall of the People | 34 mm | 1297–1440 | Central axis | 42 mm |
 
 <details>
-<summary><b>下载校验与只读检查</b></summary>
+<summary><b>File integrity and read-only checks</b></summary>
 
-用 [SHA256SUMS](SHA256SUMS) 核对文件。在 Windows PowerShell 中可执行 `Get-FileHash .\Xunyou.blend -Algorithm SHA256`。将工程与 [verify_scene.py](verify_scene.py) 放在同一目录，并确保命令行能找到 Blender：
+Compare the download with [SHA256SUMS](SHA256SUMS). In PowerShell, run `Get-FileHash .\Xunyou.blend -Algorithm SHA256`. Place [verify_scene.py](verify_scene.py) next to the scene. With Blender on your path:
 
 ```sh
 blender --background --factory-startup --disable-autoexec Xunyou.blend --python-exit-code 1 --python verify_scene.py
 ```
 
-脚本检查输出设置、图像打包、配乐哈希及相机区间，不保存场景、不启动渲染。`scripts/` 中的制作脚本使用特定历史底稿和外部素材，不是从零重建工程的安装程序。
+This reads the scene settings, image packing, audio hash and camera ranges without saving changes. The [production scripts](scripts/) depend on earlier scene files and external assets. They document the individual modelling steps.
 
 </details>
 
-## 制作沿革
+## How the scene grew
 
-| 版本 | 主要变化 |
+| Revision | Focus |
 | --- | --- |
-| Axis → V12 | 建立建筑体量与桥体，把石作、木构、广场与周边街区逐步拆开细化。 |
-| Springtime → Jinshui | 调整日光与天空，重做花坛、接待空间、路面、旗面和水岸。 |
-| Guancheng → Dengxia | 追到翼角、望柱和灯笼近景，重绘彩画，逐次调整石雕、漆木与织物。 |
-| Shicheng → R3 | 加入街景与十镜调度，修复门扇穿模，改造三座公共建筑立面、华灯和绿地。 |
-| R4 → R5 | 调整行人步态、车辆滚动与四段运镜，打包管弦乐《Axis》。 |
+| Axis → V12 | Blocked out the gate and bridges, then developed the stonework, timber frame, square and surrounding streets. |
+| Springtime → Jinshui | Refined the daylight, planting, reception room, flag cloth, paving and water. |
+| Guancheng → Dengxia | Reworked the eaves, bridge posts, painted ornament, carved stone, lacquer and lanterns for close views. |
+| Shicheng → R3 | Added street life and ten viewpoints, corrected the fit of the gate leaves and rebuilt façades, lamps and planting. |
+| R4 → R5 | Refined foot contact, wheel rotation and four camera paths. Packed the orchestral score *Axis*. |
 
-**[继续阅读逐轮改造、对照图和复核数据 →](ITERATIONS.md)**
+[**Making of: revisions, comparisons and measurements (中文) →**](ITERATIONS.md)
 
-本项目是建筑可视化研究。城楼内景为视觉推演，广场三座公共建筑以外观为主，远景街区用于交代城市尺度。人物与车流按建筑观看距离设计。实拍摄影、纹理、模型和声音的署名与许可见 [SOURCES.md](SOURCES.md)。
+The gate interior is an interpretation based on photographs. The three large buildings on the square are exterior studies. The distant neighbourhoods, people and vehicles establish scale. [Photography, assets and permissions](SOURCES.md)
+
+**Further reading** · The Palace Museum on [dougong bracket sets](https://www.dpm.org.cn/architectural_art/246282.html) and [hexi painting](https://www.dpm.org.cn/lemmas/241414.html) · UNESCO on [Chinese timber-frame craftsmanship](https://ich.unesco.org/en/RL/chinese-traditional-architectural-craftsmanship-for-timber-framed-structures-00223)
